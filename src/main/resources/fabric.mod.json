@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "id": "mxrlon",
+  "version": "1.9.0",
+  "name": "7 Mxrlon Essentials",
+  "description": "ItemScale, Drop Protection, Dropped Loot, InvSee Summary, Inventory Save",
+  "environment": "client",
+  "entrypoints": { "client": ["de.mxrlon.Mxrlon"] },
+  "mixins": ["mxrlon.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "minecraft": "1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}

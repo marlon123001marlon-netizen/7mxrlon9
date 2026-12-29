@@ -1,0 +1,7 @@
+{
+  "required": true,
+  "package": "de.mxrlon.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": ["GuiGraphicsMixin", "ItemStackRenderStateAccessor", "ContainerScreenAccessor", "ItemEntityRenderStateMixin", "ItemEntityRendererMixin", "ItemInHandRendererMixin", "ItemInHandLayerMixin", "LocalPlayerMixin", "GameModeMixin", "ScreenEffectMixin", "TotemParticleMixin", "SoundEngineMixin"],
+  "injectors": { "defaultRequire": 1 }
+}
